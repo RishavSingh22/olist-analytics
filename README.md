@@ -6,9 +6,17 @@ Analysis of ~99,000 orders from the Olist Brazilian marketplace (2016–2018), d
 
 
 
-**Live dashboard:** (link added after deployment). It runs on a free tier, so it sleeps when idle and the first load can take about a minute.
+**Live dashboard:** https://olist-analytics-45vg.onrender.com/. It runs on a free tier, so it sleeps when idle and the first load can take about a minute.
 
 
+
+## Screenshots
+
+![Overview](docs/screenshots/dashboard-overview.png)
+
+![Delivery vs reviews](docs/screenshots/dashboard-delivery.png)
+
+![Sellers](docs/screenshots/dashboard-sellers.png)
 
 ## Questions and findings
 
