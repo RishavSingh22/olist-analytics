@@ -26,7 +26,7 @@ overall_score = (buckets["orders"] * buckets["avg_score"]).sum() / buckets["orde
 
 st.title("Olist E-commerce Analytics")
 st.write(
-    "Six business questions answered with SQL (DuckDB) on the Olist Brazilian e-commerce dataset. "
+    "Seven business questions answered with SQL (DuckDB) on the Olist Brazilian e-commerce dataset. "
     "Revenue means item price only (freight excluded), delivered orders only, in Brazilian reais (BRL). "
     "Trend analysis covers January 2017 to August 2018."
 )
