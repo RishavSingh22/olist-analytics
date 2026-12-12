@@ -1,0 +1,16 @@
+category,orders,revenue,pct_of_revenue,avg_item_price
+health_beauty,8610,1229557.0,9.3,130.5
+watches_gifts,5491,1163466.0,8.8,198.7
+bed_bath_table,9267,1022956.0,7.8,93.5
+sports_leisure,7513,952840.0,7.2,113.2
+computers_accessories,6518,888056.0,6.7,116.4
+furniture_decor,6258,706237.0,5.4,87.2
+housewares,5734,614342.0,4.7,90.6
+cool_stuff,3552,609158.0,4.6,164.1
+auto,3802,577838.0,4.4,139.8
+garden_tools,3443,469135.0,3.6,110.0
+toys,3782,467180.0,3.5,116.6
+baby,2800,399051.0,3.0,134.3
+perfumery,3060,385316.0,2.9,116.4
+telephony,4086,309632.0,2.3,70.0
+office_furniture,1248,266853.0,2.0,160.6
